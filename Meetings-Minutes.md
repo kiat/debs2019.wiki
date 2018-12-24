@@ -26,6 +26,15 @@ Agenda:
 
 Minutes: 
 
+
+**Understanding the data set. **
+
+
+
+
+
+
+**About the Hobbit Platform**
 They will use again the Hobbit platform. 
 https://github.com/hobbit-project/platform
 
