@@ -23,3 +23,16 @@ Agenda:
 1. Introducing our Team Members 
 2. Understanding the DEBS Challenge Call 
 3. Discuss briefly state of the art for Object Recognition 
+
+Minutes: 
+
+They will use again the Hobbit platform. 
+https://github.com/hobbit-project/platform
+
+Adapter Java - Java SKD https://github.com/hobbit-project/java-sdk
+
+Hobbit Website is still working
+[https://master.project-hobbit.eu](https://master.project-hobbit.eu) (Create an account for yourself if you like)
+
+
+
