@@ -1,5 +1,12 @@
 Meetings
 
+Short Names: 
+
+**KT:** Kia Teymourian
+**SF:** Saeed Fathollahzadeh 
+**DJ:** Dimitrije Jankov 
+**SG:** Sambasiva Rao Gangineni
+**HN:** Harshad Reddy Nalla
 
 ## 2018.12.24 - 1:00 ET - First Meeting
 
