@@ -1,5 +1,7 @@
 # Welcome to the debs2019 wiki!
 
+Meeting Documentation 
+[https://docs.google.com/document/d/1dcJzAxFuIbXDEvaB10HAXcR3-O-UEEkoQWcknR9ADP4/edit?usp=sharing](https://docs.google.com/document/d/1dcJzAxFuIbXDEvaB10HAXcR3-O-UEEkoQWcknR9ADP4/edit?usp=sharing)
 
 ## Related Papers 
 
