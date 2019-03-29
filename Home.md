@@ -2,7 +2,6 @@
 
 ## Related Papers (sorted by Date)
 
-* 
 
 * **SPNet: Deep 3D Object Classification and Retrieval using Stereographic Projection (Nov 2018)** 
 https://www.researchgate.net/publication/328758865_SPNet_Deep_3D_Object_Classification_and_Retrieval_using_Stereographic_Projection
