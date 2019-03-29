@@ -2,6 +2,11 @@
 
 ## Related Papers (sorted by Date)
 
+* **SPNet: Deep 3D Object Classification and Retrieval using Stereographic Projection (Nov 2018)** 
+https://www.researchgate.net/publication/328758865_SPNet_Deep_3D_Object_Classification_and_Retrieval_using_Stereographic_Projection
+ , https://arxiv.org/abs/1811.01571 
+
+
 * **SqueezeSeg: Convolutional Neural Nets with Recurrent CRF for Real-Time Road-Object Segmentation from 3D LiDAR Point Cloud (May 2018)**
 https://ieeexplore.ieee.org/document/8462926 , https://arxiv.org/abs/1710.07368  , https://github.com/BichenWuUCB/SqueezeSeg , https://youtu.be/Xyn5Zd3lm6s
 
@@ -14,7 +19,8 @@ https://github.com/qianguih/voxelnet
 
 
 
-
+* **Neural Network for 3D object classification (2016)** 
+http://cs231n.stanford.edu/reports/2016/pdfs/417_Report.pdf 
 
 
 
