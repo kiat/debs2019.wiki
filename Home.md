@@ -2,6 +2,8 @@
 
 ## Related Papers (sorted by Date)
 
+* 
+
 * **SPNet: Deep 3D Object Classification and Retrieval using Stereographic Projection (Nov 2018)** 
 https://www.researchgate.net/publication/328758865_SPNet_Deep_3D_Object_Classification_and_Retrieval_using_Stereographic_Projection
  , https://arxiv.org/abs/1811.01571 
@@ -18,9 +20,18 @@ https://arxiv.org/abs/1711.06396 (preprint version)
 https://github.com/qianguih/voxelnet
 
 
+* **Point cloud labeling using 3D Convolutional Neural Network**
+http://www.cvlibs.net/projects/autonomous_vision_survey/literature/Huang2016ICPR.pdf , https://ieeexplore.ieee.org/abstract/document/7900038 
 
 * **Neural Network for 3D object classification (2016)** 
 http://cs231n.stanford.edu/reports/2016/pdfs/417_Report.pdf 
+
+
+* **VoxNet: A 3D Convolutional Neural Network for Real-Time Object
+Recognition (2015)** 
+https://www.ri.cmu.edu/pub_files/2015/9/voxnet_maturana_scherer_iros15.pdf  , https://ieeexplore.ieee.org/document/7353481 
+
+* ** **
 
 
 
