@@ -2,7 +2,7 @@
 
 ## Related Papers 
 
-* VoxelNet: End-to-End Learning for Point Cloud Based 3D Object Detection (Nov. 2017) 
+* **VoxelNet: End-to-End Learning for Point Cloud Based 3D Object Detection (Nov. 2017)**  
 http://openaccess.thecvf.com/content_cvpr_2018/CameraReady/3333.pdf (CameraReady Version)
 https://arxiv.org/abs/1711.06396 (preprint version)
 https://github.com/qianguih/voxelnet
