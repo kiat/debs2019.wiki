@@ -20,6 +20,9 @@ http://openaccess.thecvf.com/content_cvpr_2018/CameraReady/3333.pdf (CameraReady
 https://arxiv.org/abs/1711.06396 (preprint version)
 https://github.com/qianguih/voxelnet
 
+* **OctNet: Learning Deep 3D Representations at High Resolutions** 
+http://www.cvlibs.net/publications/Riegler2017CVPR.pdf 
+
 
 * **Point cloud labeling using 3D Convolutional Neural Network**
 http://www.cvlibs.net/projects/autonomous_vision_survey/literature/Huang2016ICPR.pdf , https://ieeexplore.ieee.org/abstract/document/7900038 
