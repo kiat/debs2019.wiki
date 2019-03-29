@@ -21,7 +21,7 @@ https://arxiv.org/abs/1711.06396 (preprint version)
 https://github.com/qianguih/voxelnet
 
 * **OctNet: Learning Deep 3D Representations at High Resolutions** 
-http://www.cvlibs.net/publications/Riegler2017CVPR.pdf 
+http://www.cvlibs.net/publications/Riegler2017CVPR.pdf , https://www.youtube.com/watch?v=qYyephF2BBw 
 
 
 * **Point cloud labeling using 3D Convolutional Neural Network**
