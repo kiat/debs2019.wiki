@@ -1,11 +1,27 @@
 # Welcome to the debs2019 wiki!
 
-## Related Papers 
+## Related Papers (sorted by Date)
+
+* SqueezeSeg: Convolutional Neural Nets with Recurrent CRF for Real-Time Road-Object Segmentation from 3D LiDAR Point Cloud (May 2018) 
+https://ieeexplore.ieee.org/document/8462926 
+
+https://arxiv.org/abs/1710.07368
+
+https://github.com/BichenWuUCB/SqueezeSeg
+
+https://youtu.be/Xyn5Zd3lm6s
+
+
 
 * **VoxelNet: End-to-End Learning for Point Cloud Based 3D Object Detection (Nov. 2017)**  
 http://openaccess.thecvf.com/content_cvpr_2018/CameraReady/3333.pdf (CameraReady Version)
 https://arxiv.org/abs/1711.06396 (preprint version)
 https://github.com/qianguih/voxelnet
+
+
+
+
+
 
 
 
