@@ -9,6 +9,8 @@ https://www.researchgate.net/publication/328758865_SPNet_Deep_3D_Object_Classifi
  , https://arxiv.org/abs/1811.01571 
 
 
+* **SqueezeSegV2: Improved Model Structure and Unsupervised Domain Adaptation for Road-Object Segmentation from a LiDAR Point Cloud (Sep 2018)**  https://arxiv.org/abs/1809.08495 , https://www.researchgate.net/publication/327858896_SqueezeSegV2_Improved_Model_Structure_and_Unsupervised_Domain_Adaptation_for_Road-Object_Segmentation_from_a_LiDAR_Point_Cloud
+
 * **SqueezeSeg: Convolutional Neural Nets with Recurrent CRF for Real-Time Road-Object Segmentation from 3D LiDAR Point Cloud (May 2018)**
 https://ieeexplore.ieee.org/document/8462926 , https://arxiv.org/abs/1710.07368  , https://github.com/BichenWuUCB/SqueezeSeg , https://youtu.be/Xyn5Zd3lm6s
 
