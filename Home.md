@@ -2,7 +2,7 @@
 
 ## Related Papers (sorted by Date)
 
-* SqueezeSeg: Convolutional Neural Nets with Recurrent CRF for Real-Time Road-Object Segmentation from 3D LiDAR Point Cloud (May 2018) 
+* **SqueezeSeg: Convolutional Neural Nets with Recurrent CRF for Real-Time Road-Object Segmentation from 3D LiDAR Point Cloud (May 2018)**
 https://ieeexplore.ieee.org/document/8462926 , https://arxiv.org/abs/1710.07368  , https://github.com/BichenWuUCB/SqueezeSeg , https://youtu.be/Xyn5Zd3lm6s
 
 
