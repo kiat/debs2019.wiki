@@ -2,7 +2,7 @@
 
 * https://en.wikipedia.org/wiki/Category:Image_segmentation
 * https://en.wikipedia.org/wiki/Watershed_(image_processing)
-
+* http://scikit-image.org/docs/dev/user_guide/numpy_images.html
 
 * https://slideplayer.com/slide/11413747/
 * https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_watershed/py_watershed.html
