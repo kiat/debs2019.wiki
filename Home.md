@@ -2,6 +2,7 @@
 
 https://slideplayer.com/slide/11413747/
 
+https://towardsdatascience.com/image-segmentation-using-pythons-scikit-image-module-533a61ecc980
 
 
 ## Related Papers (sorted by Date)
