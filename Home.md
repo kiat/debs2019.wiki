@@ -1,7 +1,7 @@
 
 
 * https://slideplayer.com/slide/11413747/
-
+* https://en.wikipedia.org/wiki/Watershed_(image_processing)
 * https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_watershed/py_watershed.html
 
 * https://towardsdatascience.com/image-segmentation-using-pythons-scikit-image-module-533a61ecc980
