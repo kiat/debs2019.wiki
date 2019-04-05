@@ -1,8 +1,10 @@
 
 
-https://slideplayer.com/slide/11413747/
+* https://slideplayer.com/slide/11413747/
 
-https://towardsdatascience.com/image-segmentation-using-pythons-scikit-image-module-533a61ecc980
+* https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_watershed/py_watershed.html
+
+* https://towardsdatascience.com/image-segmentation-using-pythons-scikit-image-module-533a61ecc980
 
 
 ## Related Papers (sorted by Date)
