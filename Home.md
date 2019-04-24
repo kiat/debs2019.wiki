@@ -12,6 +12,8 @@
 
 ## Related Papers (sorted by Date)
 
+* Shape-based Recognition of 3D Point Clouds in Urban Environments http://www.cs.princeton.edu/~funk/iccv09.pdf 
+
 
 * **SPNet: Deep 3D Object Classification and Retrieval using Stereographic Projection (Nov 2018)** 
 https://www.researchgate.net/publication/328758865_SPNet_Deep_3D_Object_Classification_and_Retrieval_using_Stereographic_Projection
