@@ -12,7 +12,20 @@
 
 ## Related Papers (sorted by Date)
 
+
+***
+## Point-Cloud Based Approaches 
+
+
+* Towards 3D Object Recognition via Classification of Arbitrary Object Tracks https://cs.stanford.edu/people/teichman/papers/icra2011.pdf 
+
 * Shape-based Recognition of 3D Point Clouds in Urban Environments http://www.cs.princeton.edu/~funk/iccv09.pdf 
+
+
+***
+
+
+
 
 
 * **SPNet: Deep 3D Object Classification and Retrieval using Stereographic Projection (Nov 2018)** 
